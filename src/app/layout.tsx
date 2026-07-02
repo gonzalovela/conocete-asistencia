@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://conocete-asistencia.vercel.app"),
+  metadataBase: new URL("https://asistencia.conocete.acropolis.pe"),
   title: "Conócete Asistencia",
   description: "Dashboard de asistencia e inscritos para Conócete a ti mismo.",
   icons: {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Conócete Asistencia",
     description: "Dashboard de asistencia e inscritos para Conócete a ti mismo.",
-    url: "https://conocete-asistencia.vercel.app",
+    url: "https://asistencia.conocete.acropolis.pe",
     siteName: "Conócete Asistencia",
     images: [
       {
