@@ -1,0 +1,4 @@
+mes,pais,ciudad,sede,nombre_sintesis,titulo_evento,tipo_actividad,fecha,hora_inicio,hora_fin,secretario_email,apoyo_1_email,apoyo_2_email,informativo_emails,observaciones
+2026-07,Peru,Arequipa,Cayma,FORTALEZA,El arte de vivir con fortaleza,evento,2026-07-02,19:15,20:45,secretario@example.com,apoyo1@example.com,apoyo2@example.com,,
+2026-07,Peru,Arequipa,Cayma,FORTALEZA,El arte de vivir con fortaleza,evento,2026-07-13,19:15,20:45,secretario@example.com,apoyo1@example.com,apoyo2@example.com,,
+2026-07,Peru,Lima,La Molina,CLASES GRATIS,Conócete a ti mismo,clase gratis,2026-07-16,19:30,21:00,secretario@example.com,apoyo1@example.com,,,

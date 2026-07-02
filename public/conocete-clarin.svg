@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Conocete Bot megaphone icon</title>
+  <desc id="desc">A golden megaphone sounding a call over a deep green field.</desc>
+  <rect width="512" height="512" rx="112" fill="#173f2a"/>
+  <circle cx="390" cy="120" r="58" fill="#f6c95c" opacity=".16"/>
+  <path d="M81 270c0-38 31-69 69-69h70v138h-70c-38 0-69-31-69-69Z" fill="#fff0b8"/>
+  <path d="M211 202 405 122c22-9 46 7 46 31v234c0 24-24 40-46 31l-194-80V202Z" fill="#f4c44f"/>
+  <path d="M409 128v284l22 9c14 6 30-4 30-20V139c0-16-16-26-30-20l-22 9Z" fill="#f8d771"/>
+  <path d="M211 202v136l56 23V179l-56 23Z" fill="#d99b2d"/>
+  <path d="M138 339c10 54 49 91 101 91h30c14 0 25-11 25-25s-11-25-25-25h-30c-24 0-42-15-49-41h-52Z" fill="#f4c44f"/>
+  <path d="M141 228h76v84h-76c-23 0-42-19-42-42s19-42 42-42Z" fill="#f8d771"/>
+  <path d="M61 171c28-35 66-62 111-76" fill="none" stroke="#fff0b8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M62 369c28 35 66 62 111 76" fill="none" stroke="#fff0b8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M46 270h-1" fill="none" stroke="#fff0b8" stroke-width="24" stroke-linecap="round"/>
+  <path d="M291 169v202" fill="none" stroke="#173f2a" stroke-width="14" stroke-linecap="round" opacity=".32"/>
+</svg>
